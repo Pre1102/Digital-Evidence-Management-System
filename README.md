@@ -1,4 +1,4 @@
-# Digital Evidence Management System (DEMS)
+# Digital Evidence Management System (EviChain)
 
 A full-stack decentralized application (dApp) for managing and verifying digital evidence securely using blockchain and IPFS.
 
